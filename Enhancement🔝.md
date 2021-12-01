@@ -65,6 +65,8 @@ class CompanyView(View):
 ```
 
 ## DB hit 줄이기 참고
+관련 참고 글) https://blog.myungseokang.dev/posts/django-query-optimization/
+
 [https://github.com/JE6BOKM/wanted/blob/develop/apps/company_info/views.py#L106](https://github.com/JE6BOKM/wanted/blob/develop/apps/company_info/views.py#L106)
 
 관련 내용으로는 참고 바랍니다.
