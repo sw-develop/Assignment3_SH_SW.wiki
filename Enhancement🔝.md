@@ -1,5 +1,12 @@
-ERD 고민 참고) https://github.com/Pre-Onboarding-Listerine/wanted-lab-assignment/wiki/20211108-ERD-회의
 
+
+## ETC
+- FastAPI 공식문서 참고해서 폴더 구조 분리하기
+
+## ERD 고민 참고 
+https://github.com/Pre-Onboarding-Listerine/wanted-lab-assignment/wiki/20211108-ERD-회의
+
+## 검색, 추가 개선 참고
 개선 참고1) Company Search
 ```python
 class CompanyList(Resource):
