@@ -55,3 +55,22 @@ class CompanyView(View):
 
         return JsonResponse(data=ret_data, status=201)
 ```
+
+## DB hit 줄이기 참고
+[https://github.com/JE6BOKM/wanted/blob/develop/apps/company_info/views.py#L106](https://github.com/JE6BOKM/wanted/blob/develop/apps/company_info/views.py#L106)
+
+관련 내용으로는 참고 바랍니다.
+
+[prefetch_related](https://docs.djangoproject.com/en/3.2/ref/models/querysets/#prefetch-related)
+
+[select_related](https://docs.djangoproject.com/en/3.2/ref/models/querysets/#select-related)
+
+django 개발자고 몰랐던 내용이라면 도움이 될거같습니다
+
+**[views.py](https://github.com/JE6BOKM/wanted/blob/develop/apps/company_info/views.py)**
+
+[JE6BOKM/wanted](https://github.com/JE6BOKM/wanted)
+
+| 봇이 추가한
+
+[GitHub](https://w1635403572-36t214024.slack.com/services/B02KRBTP142)
