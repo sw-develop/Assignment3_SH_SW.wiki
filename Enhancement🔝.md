@@ -2,6 +2,7 @@
 
 ## ETC
 - FastAPI 공식문서 참고해서 폴더 구조 분리하기
+- 리팩토링할 부분 : app.py에서 내가 작성한 POST 코드 상세하게 분리하기(app.py에서의 코드 줄이기)
 
 ## ERD 고민 참고 
 https://github.com/Pre-Onboarding-Listerine/wanted-lab-assignment/wiki/20211108-ERD-회의
